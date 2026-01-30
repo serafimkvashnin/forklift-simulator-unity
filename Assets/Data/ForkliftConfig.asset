@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 260ab5e8ef43ddd4fb9474ec786b30e7, type: 3}
+  m_Name: ForkliftConfig
+  m_EditorClassIdentifier: Assembly-CSharp::ForkliftSimulator.Core.Configs.ForkliftConfig
+  _maxFuel: 100
+  _fuelConsumptionRate: 0.5
+  _lowFuelThreshold: 0.5
+  _lowFuelSpeedMultiplier: 0.5
+  _maxSpeed: 20
+  _maxSteerAngle: 45
+  _motorTorque: 1500
+  _brakeTorque: 3000
+  _reverseTorque: 500
+  _downforce: 100
+  _centerOfMass: {x: 0, y: -0.5, z: 0.3}
+  _steerHelper: 0.5
+  _tractionControl: 0.5
+  _slipLimit: 0.3
+  _forkSpeed: 1
+  _forkMinHeight: 0
+  _forkMaxHeight: 3
+  _mastMaxHeight: 1.5
